@@ -1,0 +1,91 @@
+/* ------------------ Fondo de la página ------------------ */
+body {
+    margin: 12;
+    padding: 0;
+    height: 100vh;
+    font-family: 'Arial', sans-serif;
+    background-image: url('https://img.freepik.com/vector-gratis/sala-solo-paciente-clinica-privada-moderna_107791-16707.jpg?semt=ais_incoming&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7); 
+    flex-direction: column;
+}
+
+/* ------------------ Logo y Título ------------------ */
+.logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.hospital-logo {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.logo-section h1 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.logo-section h1 span {
+    color: #00aaff;
+}
+
+/* ------------------ Login Box ------------------ */
+.login-box {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 1;
+    border: 1; 
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background: rgba(255,255,255,0.2); 
+    color: white;
+}
+
+.login-box input::placeholder {
+    color: #f0f0f0;
+}
+
+.login-box input:focus {
+    background: rgba(255,255,255,0.4);
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #00aaff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background-color: #0077cc;
+}
+
+/* ------------------ Mensaje de error ------------------ */
+.message {
+    color: #ff6666;
+    margin-top: 123px;
+    font-size: 14px;
+}
